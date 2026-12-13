@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "description": "Double Up courts for oh-my-pi: cross-harness pair play with the [CC] mod.",
   "type": "module",
+  "omp": {
+    "extensions": ["./src/index.ts"]
+  },
   "files": [
     "src"
   ],
