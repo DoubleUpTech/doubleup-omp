@@ -1,0 +1,22 @@
+{
+  "name": "doubleup-omp",
+  "version": "0.1.0",
+  "description": "Double Up courts for oh-my-pi: cross-harness pair play with the [CC] mod.",
+  "type": "module",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "check": "tsc -p . --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@doubleuptech/doubleup-core": "git+https://github.com/DoubleUpTech/doubleup-plugins.git#v0.2.3"
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-coding-agent": "19.6.0",
+    "@types/bun": "^1.3.11",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}
